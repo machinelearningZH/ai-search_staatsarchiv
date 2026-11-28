@@ -3619,7 +3619,6 @@ dependencies = [
     { name = "annotated-doc" },
     { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "pydantic" },
-    { name = "pydantic" },
     { name = "rich" },
     { name = "shellingham" },
 ]
